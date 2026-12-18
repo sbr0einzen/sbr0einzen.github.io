@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大雷擦狙击网站免费_狙击游戏免费在线玩_大雷狙击网站资源合集</title>
+<meta name="description" content="大雷擦狙击网站免费提供大雷擦狙击系列免费在线入口、狙击玩法解析、装备评测、赛事资讯与新手攻略，免下载即可体验大雷狙击射击乐趣。">
+<meta name="keywords" content="大雷擦狙击网站免费,狙击游戏免费在线玩,大雷狙击,擦狙击,免费狙击游戏">
+<meta name="theme-color" content="#0e2a47">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --c-primary:#0e2a47;
+  --c-primary-2:#1b4b7a;
+  --c-accent:#e8622a;
+  --c-accent-2:#ff8a4c;
+  --c-bg:#f4f7fb;
+  --c-surface:#ffffff;
+  --c-line:#d8e2ee;
+  --c-text:#1d2a36;
+  --c-muted:#5b6c7d;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(14,42,71,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  background:var(--c-bg);
+  color:var(--c-text);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--c-primary-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--c-accent);}
+:focus-visible{outline:3px solid var(--c-accent);outline-offset:2px;}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto;}
+h1,h2,h3{line-height:1.35;color:var(--c-primary);margin:0 0 .6em;}
+h1{font-size:clamp(1.7rem,4.4vw,2.6rem);letter-spacing:.01em;}
+h2{font-size:clamp(1.35rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+/* ===== Header ===== */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--c-line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--c-primary);letter-spacing:.02em;}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--c-primary),var(--c-primary-2) 55%,var(--c-accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+}
+.nav-toggle{
+  display:none;background:var(--c-primary);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+nav.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:9px;
+  color:var(--c-text);font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eaf1f9;color:var(--c-primary);}
+nav.main-nav a.is-active{background:var(--c-primary);color:#fff;}
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0b2038 0%,#14406b 48%,#1f5d92 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 20%,rgba(232,98,42,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:2.2rem;
+  align-items:center;padding:3.2rem 0 3.4rem;
+}
+.hero h1{color:#fff;margin-bottom:.5rem;}
+.hero .eyebrow{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  border-radius:999px;padding:.22rem .8rem;font-size:.8rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.02rem;color:#dbe9f7;max-width:38em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border-radius:11px;padding:.68rem 1.25rem;
+  font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--c-accent);color:#fff;box-shadow:0 6px 18px rgba(232,98,42,.4);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--c-accent-2);color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.2);color:#fff;transform:translateY(-2px);}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.32);
+  border:1px solid rgba(255,255,255,.18);background:#0b2038;
+}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div{min-width:88px;}
+.hero-stats strong{display:block;font-size:1.45rem;color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.82rem;color:#b6cde3;}
+/* ===== Sections ===== */
+section{padding:3.4rem 0;}
+section.alt{background:var(--c-surface);}
+.section-head{max-width:64em;margin-bottom:1.8rem;}
+.section-head p{color:var(--c-muted);margin:0;}
+.section-kicker{
+  display:inline-block;color:var(--c-accent);font-weight:800;font-size:.82rem;
+  letter-spacing:.14em;margin-bottom:.4rem;text-transform:uppercase;
+}
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 32px rgba(14,42,71,.16);border-color:#b9d0e6;}
+.card h3{margin-bottom:.45rem;}
+.card p{color:var(--c-muted);font-size:.94rem;margin:0;}
+.card-tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--c-primary-2);
+  background:#e8f0f9;border-radius:999px;padding:.14rem .65rem;margin-bottom:.65rem;
+}
+.feature-media{border-radius:12px;overflow:hidden;margin-bottom:.9rem;background:#e6eef7;}
+.feature-media img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--c-line);background:#fff;color:var(--c-text);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--c-primary-2);color:var(--c-primary-2);}
+.chip.is-active{background:var(--c-primary);border-color:var(--c-primary);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex:1 1 260px;max-width:380px;}
+.search-box input{
+  flex:1;border:1px solid var(--c-line);border-radius:10px;padding:.55rem .85rem;
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--c-text);
+}
+.search-box input:focus{border-color:var(--c-primary-2);outline:none;box-shadow:0 0 0 3px rgba(27,75,122,.14);}
+.search-box button{
+  border:0;border-radius:10px;background:var(--c-primary-2);color:#fff;
+  padding:.55rem 1rem;font-weight:700;cursor:pointer;font-size:.9rem;
+}
+.search-box button:hover{background:var(--c-primary);}
+.filter-status{font-size:.86rem;color:var(--c-muted);margin:0 0 1rem;}
+.empty-tip{
+  display:none;text-align:center;color:var(--c-muted);padding:2rem 1rem;
+  border:1px dashed var(--c-line);border-radius:var(--radius);background:#fafcff;
+}
+/* weapon list */
+.weapon-item{
+  display:grid;grid-template-columns:150px 1fr;gap:1.1rem;align-items:center;
+  background:var(--c-surface);border:1px solid var(--c-line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.weapon-item:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(14,42,71,.14);}
+.weapon-item img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;}
+.weapon-item h3{margin:0 0 .3rem;font-size:1.08rem;}
+.weapon-item p{margin:0 0 .55rem;color:var(--c-muted);font-size:.92rem;}
+.meta-row{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;}
+.pill{font-size:.76rem;font-weight:700;padding:.16rem .6rem;border-radius:999px;background:#eef4fb;color:var(--c-primary-2);}
+.pill.hot{background:#fdece4;color:#b8421a;}
+/* interaction row */
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.85rem;}
+.act{
+  border:1px solid var(--c-line);background:#fff;border-radius:9px;padding:.34rem .7rem;
+  font-size:.82rem;font-weight:700;color:var(--c-muted);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.act:hover{border-color:var(--c-primary-2);color:var(--c-primary-2);}
+.act.is-liked{background:#fdece4;border-color:#f0b79c;color:#b8421a;}
+.act.is-saved{background:#e9f6ee;border-color:#a5d6b8;color:#1e7343;}
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--c-line);}
+.timeline li{position:relative;padding:0 0 1.5rem 1.5rem;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;border-radius:50%;
+  background:var(--c-accent);border:2px solid #fff;box-shadow:0 0 0 2px var(--c-line);
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--c-accent);letter-spacing:.04em;}
+.timeline h3{font-size:1.02rem;margin:.2rem 0 .3rem;}
+.timeline p{margin:0;color:var(--c-muted);font-size:.93rem;}
+/* FAQ */
+.faq-item{border:1px solid var(--c-line);border-radius:12px;background:var(--c-surface);margin-bottom:.7rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--c-primary);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f6fafe;}
+.faq-q .icon{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:#eaf1f9;color:var(--c-primary-2);
+  display:grid;place-items:center;font-size:.85rem;transition:transform .2s;}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--c-primary);color:#fff;}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--c-muted);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+/* CTA banner */
+.cta{
+  background:linear-gradient(115deg,#0e2a47,#1b4b7a);
+  color:#fff;border-radius:18px;padding:2.2rem;display:grid;
+  grid-template-columns:1.3fr .7fr;gap:1.6rem;align-items:center;
+  box-shadow:0 18px 40px rgba(14,42,71,.28);
+}
+.cta h2{color:#fff;margin-bottom:.5rem;}
+.cta p{color:#c8dbee;margin:0;}
+/* footer */
+footer.site-footer{background:#0b2038;color:#b6cde3;padding:2.8rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;}
+footer ul{list-style:none;margin:0;padding:0;}
+footer li{margin-bottom:.4rem;font-size:.9rem;}
+footer a{color:#b6cde3;}
+footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9c2;}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--c-primary);color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--c-accent);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(232,98,42,.42);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);background:var(--c-accent-2);}
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav.main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--c-line);box-shadow:0 12px 24px rgba(14,42,71,.12);}
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem .8rem 1rem;}
+  nav.main-nav a{padding:.7rem .6rem;border-bottom:1px solid #eef3f9;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .weapon-item{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  section{padding:2.5rem 0;}
+  .cta{padding:1.6rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .logo{font-size:1rem;}
+  .btn{padding:.6rem 1rem;font-size:.9rem;}
+  .hero-stats strong{font-size:1.2rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大雷擦狙击网站免费",
+  "url":"https://www.daleichaju.example/",
+  "description":"大雷擦狙击网站免费提供大雷擦狙击系列免费在线入口、狙击玩法解析、装备评测、赛事资讯与新手攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"大雷擦狙击网站免费",
+    "url":"https://www.daleichaju.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.daleichaju.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="大雷擦狙击网站免费 首页">
+      <span class="logo-mark" aria-hidden="true">雷</span>
+      <span>大雷擦狙击网站免费</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-controls="mainNav" aria-expanded="false">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="is-active">玩法概览</a></li>
+        <li><a href="#modes">模式精选</a></li>
+        <li><a href="#gear">装备评析</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#guide">新手攻略</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">免费在线 · 免下载 · 即点即玩</span>
+        <h1 id="heroTitle">大雷擦狙击网站免费，把狙击手的每一次屏息都交还给你</h1>
+        <p class="lead">大雷擦狙击网站免费聚焦狙击射击的完整玩法链路：从开镜节奏、弹道预判到掩体换位，一站在此看全。无需安装客户端，打开浏览器即可进入擦狙击训练场，体验大雷狙击的快节奏对抗与长期养成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modes">查看免费入口</a>
+          <a class="btn btn-ghost" href="#guide">新手入门攻略</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>精选狙击玩法</span></div>
+          <div><strong>46</strong><span>装备与配件条目</span></div>
+          <div><strong>0元</strong><span>核心玩法永久免费</span></div>
+          <div><strong>8秒</strong><span>平均加载进入</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=70" alt="大雷擦狙击网站在线狙击场景展示，狙击镜视野与瞄准目标" loading="eager" width="1200" height="800">
+      </figure>
+    </div>
+  </section>
+
+  <!-- Overview -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Overview</span>
+        <h2 id="overviewTitle">大雷擦狙击网站免费是什么</h2>
+        <p>大雷擦狙击网站免费是一个围绕狙击枪械与远程射击建立的免费内容站点，覆盖网页端可玩玩法、狙击技巧拆解、装备数据对比与版本动态。它既服务于想零成本体验大雷狙击的休闲玩家，也服务于需要长期训练手感和走位的进阶射手。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-tag">零门槛</span>
+          <h3>浏览器即开即玩</h3>
+          <p>大雷擦狙击网站免费采用轻量化网页渲染，弱网环境下也能在数秒内完成加载。玩家无需注册账号即可进入擦狙击训练场，先练手再决定是否保存进度。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">数据透明</span>
+          <h3>装备参数逐项可查</h3>
+          <p>本站将狙击枪的开镜时间、移动惩罚、呼吸衰减与后坐回复逐项列出，配合场景推荐，帮助你在对局前完成更合理的枪械组合选择。</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">持续更新</span>
+          <h3>版本节奏同步跟进</h3>
+          <p>每逢大雷狙击版本调整，大雷擦狙击网站免费都会在二十四小时内更新数值说明与压制力变化，避免玩家沿用过期经验。</p>
+        </article>
+      </div>
+      <div class="grid grid-2" style="margin-top:1.2rem">
+        <article class="card">
+          <h3>为什么狙击玩法值得长期练习</h3>
+          <p>狙击不是单纯把准星对准目标，而是一套由信息获取、位置选择、出手时机与撤离路线构成的完整判断链条。大雷擦狙击网站免费强调“先看清、再瞄准、后出手”的节奏，把常见的失误拆成可练习的单项，让每一次对战失败都能对应到具体的改进动作。</p>
+        </article>
+        <article class="card">
+          <h3>我们如何筛选推荐内容</h3>
+          <p>站点内容依据三项标准筛选：一是玩法是否稳定可复现，二是数据是否来自可验证的对局样本，三是表达是否对新手友好。大雷擦狙击网站免费不推荐需要付费前置门槛的玩法，核心体验始终对所有人开放。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modes with filter -->
+  <section id="modes" class="alt" aria-labelledby="modesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Modes</span>
+        <h2 id="modesTitle">免费狙击模式精选与筛选</h2>
+        <p>大雷擦狙击网站免费按节奏、场景与难度整理了十二个可直接体验的玩法。使用下方标签筛选或输入关键词，实时查找与你目标最匹配的狙击训练。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="玩法分类筛选">
+          <button class="chip is-active" data-filter="all">全部</button>
+          <button class="chip" data-filter="train">训练场</button>
+          <button class="chip" data-filter="versus">对抗竞技</button>
+          <button class="chip" data-filter="snipe">远程狙击</button>
+          <button class="chip" data-filter="team">团队配合</button>
+        </div>
+        <form class="search-box" id="searchForm" role="search">
+          <input type="search" id="searchInput" placeholder="搜索玩法名称或关键词" aria-label="搜索玩法">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">当前显示全部 6 个代表玩法</p>
+
+      <div class="grid grid-3" id="modeList">
+        <article class="card mode-card" data-cat="train">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="大雷擦狙击训练场静态靶位练习界面" loading="lazy" width="800" height="500">
+          </div>
+          <span class="pill">训练场</span>
+          <h3>静态靶位呼吸练习</h3>
+          <p>固定靶位、无限弹量，专注呼吸条节奏与开镜落点控制，适合刚接触大雷擦狙击网站免费的新手建立基础手指记忆。</p>
+          <div class="actions">
+            <button class="act js-like" type="button" data-count="128">👍 <span>128</span></button>
+            <button class="act js-save" type="button">☆ 收藏</button>
+            <button class="act js-copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card mode-card" data-cat="snipe">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=70" alt="远程狙击地形掩体与射击视野示意图" loading="lazy" width="800" height="500">
+          </div>
+          <span class="pill hot">远程狙击</span>
+          <h3>长距掩体对抗</h3>
+          <p>跨度超过七百米的山脊对狙，考验预判提前量与换位节奏，是擦狙击玩法中最能体现判断力的一项。</p>
+          <div class="actions">
+            <button class="act js-like" type="button" data-count="216">👍 <span>216</span></button>
+            <button class="act js-save" type="button">☆ 收藏</button>
+            <button class="act js-copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card mode-card" data-cat="versus">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=70" alt="狙击枪瞄准镜特写与竞技对局环境" loading="lazy" width="800" height="500">
+          </div>
+          <span class="pill">对抗竞技</span>
+          <h3>三连点决胜</h3>
+          <p>双方各三次出手机会，先命中两发者取胜。节奏极快，适合练手速与心理稳定度，免费进入。</p>
+          <div class="actions">
+            <button class="act js-like" type="button" data-count="97">👍 <span>97</span></button>
+            <button class="act js-save" type="button">☆ 收藏</button>
+            <button class="act js-copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card mode-card" data-cat="team">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="团队狙击配合场景，观察手与狙击手协作" loading="lazy" width="800" height="500">
+          </div>
+          <span class="pill">团队配合</span>
+          <h3>观察手与射手双人组</h3>
+          <p>一人报点一人出手，分工清晰。大雷狙击的团队玩法强调信息传递效率，配合得当可大幅压缩出手时间。</p>
+          <div class="actions">
+            <button class="act js-like" type="button" data-count="154">👍 <span>154</span></button>
+            <button class="act js-save" type="button">☆ 收藏</button>
+            <button class="act js-copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card mode-card" data-cat="train">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="移动靶位狙击速度训练场景" loading="lazy" width="800" height="500">
+          </div>
+          <span class="pill">训练场</span>
+          <h3>变速移动靶速射</h3>
+          <p>靶位速度每十秒随机变化，迫使玩家在领先预判与延迟校正之间切换，强化临场应变。</p>
+          <div class="actions">
+            <button class="act js-like" type="button" data-count="83">👍 <span>83</span></button>
+            <button class="act js-save" type="button">☆ 收藏</button>
+            <button class="act js-copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="card mode-card" data-cat="snipe">
+          <div class="feature-media">
+            <img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=70" alt="夜间狙击视野与照明条件玩法展示" loading="lazy" width="800" height="500">
+          </div>
+          <span class="pill">远程狙击</span>
+          <h3>夜色低照度狙击</h3>
+          <p>照明受限，需依靠地形轮廓与声源判断方位。考验对环境的阅读能力，是进阶玩家的偏爱场景。</p>
+          <div class="actions">
+            <button class="act js-like" type="button" data-count="141">👍 <span>141</span></button>
+            <button class="act js-save" type="button">☆ 收藏</button>
+            <button class="act js-copy" type="button">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-tip" id="emptyTip">没有找到匹配的玩法，试试更换关键词，例如“训练”“狙击”“团队”。</div>
+    </div>
+  </section>
+
+  <!-- Gear -->
+  <section id="gear" aria-labelledby="gearTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Gear</span>
+        <h2 id="gearTitle">狙击装备与配件评析</h2>
+        <p>大雷擦狙击网站免费对常见狙击装备做了横向对照。装备没有绝对强弱，关键在于与你的打法节奏匹配。以下条目按使用场景给出倾向性建议。</p>
+      </div>
+      <div class="grid" style="gap:1rem">
+        <article class="weapon-item">
+          <img src="https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=600&q=70" alt="轻量型狙击枪装备外观与配件展示" loading="lazy" width="600" height="450">
+          <div>
+            <h3>轻量型狙击枪 · 快节奏首选</h3>
+            <p>开镜速度优秀，移动惩罚小，适合在擦狙击对局中频繁换位。缺点是远距伤害存在衰减，七百米外需两发命中。建议搭配高倍镜与轻型握把，优先提升出手速度而非单发威力。</p>
+            <div class="meta-row"><span class="pill">快节奏</span><span class="pill">中远距</span><span class="pill hot">新手友好</span></div>
+          </div>
+        </article>
+        <article class="weapon-item">
+          <img src="https://images.unsplash.com/photo-1533264066700-01b1a2e0c2ea?auto=format&fit=crop&w=600&q=70" alt="重型狙击枪与高倍瞄准镜细节展示" loading="lazy" width="600" height="450">
+          <div>
+            <h3>重型狙击枪 · 一枪定胜负</h3>
+            <p>单发伤害足以覆盖大部分目标，但开镜与移动惩罚明显。使用它需要提前站好位置，一击不中立刻转移。建议配合稳定型脚架与呼吸减耗配件，把每次出手的成功率抬到最高。</p>
+            <div class="meta-row"><span class="pill">远程</span><span class="pill">高伤害</span><span class="pill">阵地战</span></div>
+          </div>
+        </article>
+        <article class="weapon-item">
+          <img src="https://images.unsplash.com/photo-1587302912306-cf1ed9c33146?auto=format&fit=crop&w=600&q=70" alt="狙击配件瞄准镜与稳定装置组合展示" loading="lazy" width="600" height="450">
+          <div>
+            <h3>配件组合思路</h3>
+            <p>配件不是越多越好。核心顺序为：先解决稳定性，再优化开镜速度，最后才考虑外观。稳定不足会导致远距落点漂移，而开镜过慢则会错失转瞬即逝的窗口。二者冲突时，按你的常用距离取舍。</p>
+            <div class="meta-row"><span class="pill">稳定性</span><span class="pill">开镜速度</span><span class="pill">性价比</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Updates</span>
+        <h2 id="newsTitle">大雷狙击近期动态</h2>
+        <p>大雷擦狙击网站免费的资讯栏目持续记录玩法调整与社区热点，帮助你第一时间掌握节奏变化。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>冬季狙击场地块加入视野遮挡机制</h3>
+          <p>新增积雪掩体使远距对狙的能见度下降，站点已同步更新推荐站位与开镜时机建议，长距狙击玩法的基础评分随之调整。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>呼吸系统参数微调，连发收益下降</h3>
+          <p>连续开镜后呼吸条恢复变慢，靠贴脸连射压制对手的做法被削弱。大雷擦狙击网站免费在攻略区补充了换位节奏与二次瞄准备注。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-05">2026年11月5日</time>
+          <h3>免费入口新增夜间低照度对局</h3>
+          <p>夜色玩法正式纳入免费清单，所有玩家可无门槛进入。站点同步上线低照度环境下的目标识别要点与照明配件推荐。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-22">2026年10月22日</time>
+          <h3>社区赛事报名开启，双人组别首次上线</h3>
+          <p>双人组别强调观察手与射手的协同效率。大雷狙击社区在报名页提供了分工配置示例，适合想尝试配合玩法的玩家组队参与。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Guide -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">Guide</span>
+        <h2 id="guideTitle">新手练习路径与进阶要点</h2>
+        <p>大雷擦狙击网站免费建议按“姿势—预判—节奏—心理”四个阶段推进练习，每一阶段都有明确的验收标准。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>第一阶段：把姿势变成条件反射</h3>
+          <p>先在静态靶位练习开镜到落点的固定路径，每天二十分钟，连续一周。验收标准是闭眼后也能凭肌肉记忆对准靶心。此阶段不要追求命中率，只关注动作是否稳定重复。</p>
+        </article>
+        <article class="card">
+          <h3>第二阶段：读距离与预判提前量</h3>
+          <p>进入移动靶位，先放慢速度观察目标移动规律，再逐步加速。大雷擦狙击网站免费提示：预判的关键不是“猜”，而是记住目标经过地形的固定节点，按节点出手更可靠。</p>
+        </article>
+        <article class="card">
+          <h3>第三阶段：控制出手节奏</h3>
+          <p>多数失误来自急躁。每次开镜后先确认两点：目标是否在有效射程内、呼吸条是否处于稳定区间。两者满足再出手，命中率会有明显提升，这也符合大雷狙击倡导的节奏观。</p>
+        </article>
+        <article class="card">
+          <h3>第四阶段：管理心理与换位</h3>
+          <p>久攻不下时先换位再重新决策。擦狙击对局中，换个角度常常比反复瞄准更有效。把每次空枪都当作一次信息更新，而不是失败，心态会更平稳。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">FAQ</span>
+        <h2 id="faqTitle">关于大雷擦狙击网站免费的常见问题</h2>
+        <p>以下问题整理自玩家最常提出的疑问，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">大雷擦狙击网站免费需要注册账号吗？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>不需要。核心玩法全部可匿名进入，只有保存历史成绩与收藏列表时才会提示创建轻量账号，且完全免费。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机端能正常体验狙击玩法吗？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>可以。页面采用移动端优先的响应式设计，触屏环境下自动调整准星灵敏度与操作区位置，横屏体验更接近桌面端。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">为什么有些玩法对网速要求较高？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>实时对抗类玩法需要同步对手位置，延迟过高会出现命中判定偏差。大雷擦狙击网站免费建议网络延迟低于八十毫秒时进入对抗玩法，否则优先选择训练场。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">装备数据多久更新一次？<span class="icon" aria-hidden="true">＋</span></button>
+        <div class="faq-a"><p>每逢版本调整后二十四小时内更新，并在资讯栏目留下变更记录，方便你核对前后差异。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">现在就开始你的第一次深呼吸</h2>
+          <p>不用下载、不用等待，打开大雷擦狙击网站免费，选一个训练场静心练习十分钟，你会发现自己对开镜节奏的理解已经不同。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end">
+          <a class="btn btn-primary" href="#modes">立即进入玩法</a>
+          <button class="btn btn-ghost js-copy" type="button" data-copy="https://www.daleichaju.example/">复制本站地址</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>大雷擦狙击网站免费</h3>
+        <p>专注狙击射击的免费在线体验与技巧内容，从新手到进阶提供完整路径。所有核心玩法对玩家永久开放。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">玩法概览</a></li>
+          <li><a href="#modes">模式精选</a></li>
+          <li><a href="#gear">装备评析</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门玩法</h3>
+        <ul>
+          <li><a href="#modes">长距掩体对抗</a></li>
+          <li><a href="#modes">夜色低照度狙击</a></li>
+          <li><a href="#modes">静态靶位呼吸练习</a></li>
+          <li><a href="#modes">观察手与射手双人组</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#guide">新手练习路径</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 大雷擦狙击网站免费 · 免费狙击游戏在线体验</span>
+      <span>内容仅用于玩法教学与信息参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* Toast */
+  var toastTimer;
+  function showToast(msg){
+    var t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.mode-card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchForm = document.getElementById('searchForm');
+  var filterStatus = document.getElementById('filterStatus');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+  var keyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var text = card.textContent.toLowerCase();
+      var kwOk = !keyword || text.indexOf(keyword) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterStatus.textContent = visible > 0
+      ? '当前显示 ' + visible + ' 个匹配玩法'
+      : '当前没有匹配的玩法';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); });
+      chip.classList.add('is-active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+      showToast('已筛选：' + chip.textContent.trim());
+    });
+  });
+
+  function doSearch(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(keyword){
+      showToast('已搜索关键词：' + searchInput.value.trim());
+    } else {
+      showToast('已显示全部玩法');
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    doSearch();
+  });
+  searchInput.addEventListener('input', function(){
+    keyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('span');
+      var base = parseInt(likeBtn.dataset.count, 10) || 0;
+      var liked = likeBtn.classList.toggle('is-liked');
+      span.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.js-save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('is-saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.js-copy');
+    if(copyBtn){
+      var url = copyBtn.dataset.copy || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        try{
+          var ta = document.createElement('textarea');
+          ta.value = url;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast('链接已复制到剪贴板');
+        }catch(err){
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+      }
+      return;
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>

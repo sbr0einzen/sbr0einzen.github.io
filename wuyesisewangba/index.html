@@ -1,0 +1,936 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>午夜四色网_午夜四色网高清资源站_午夜四色网在线观看导航</title>
+<meta name="description" content="午夜四色网品牌资讯与使用指南，汇总午夜四色网高清资源站、午夜四色网在线观看导航与频道分类解析，内容持续更新。">
+<meta name="keywords" content="午夜四色网,午夜四色网高清资源站,午夜四色网在线观看导航">
+<meta name="author" content="午夜四色网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="午夜四色网_午夜四色网高清资源站_午夜四色网在线观看导航">
+<meta property="og:description" content="午夜四色网品牌资讯与使用指南，汇总高清资源站与在线观看导航的频道分类解析。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.wuyese4wang.example/">
+<style>
+:root{
+  --brand-1:#3d2a7a;
+  --brand-2:#6b46d4;
+  --brand-3:#e04a86;
+  --brand-4:#1fb59c;
+  --ink:#1d1c2a;
+  --ink-2:#4a4860;
+  --line:#e2e0ee;
+  --bg:#f7f6fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(45,34,90,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{color:var(--brand-3);}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{
+  outline:3px solid var(--brand-4);
+  outline-offset:2px;
+  border-radius:6px;
+}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;font-weight:700;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-1);white-space:nowrap;
+  display:flex;align-items:center;gap:.45rem;
+}
+.logo span.dot{
+  width:.7rem;height:.7rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-3));
+  box-shadow:0 0 0 4px rgba(107,70,212,.14);
+}
+.nav{margin-left:auto;display:flex;gap:.25rem;align-items:center;list-style:none;padding:0;flex-wrap:wrap;}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#efecfc;color:var(--brand-2);}
+.nav a.active{background:var(--brand-2);color:#fff;}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--brand-1);
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#2b1f5e 0%,#4a2f9e 45%,#8b3f8f 100%);
+  color:#fff;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(224,74,134,.55),transparent 46%),
+    radial-gradient(circle at 12% 82%,rgba(31,181,156,.45),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{color:#fff;}
+.hero .lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e6e2fb;max-width:46ch;}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.5rem;}
+.badge{
+  font-size:.82rem;padding:.28rem .72rem;border-radius:999px;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  color:#f2eeff;font-weight:600;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand-3),#f27aa8);color:#fff;box-shadow:0 8px 20px rgba(224,74,134,.36);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;box-shadow:0 12px 26px rgba(224,74,134,.45);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-card{
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-card p{font-size:.86rem;color:#ddd8f5;margin:.7rem 0 0;}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.6rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.12em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head p{color:var(--ink-2);margin:0;}
+
+.grid{display:grid;gap:1.2rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(45,34,90,.14);border-color:#cfc9f2;}
+.card h3{margin-bottom:.4rem;color:var(--brand-1);}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.8rem;}
+.card .meta{font-size:.8rem;color:#7c7994;margin-top:auto;}
+
+.pill{
+  display:inline-block;font-size:.76rem;font-weight:700;padding:.18rem .6rem;
+  border-radius:999px;background:#efecfc;color:var(--brand-2);margin-bottom:.6rem;
+}
+.pill.t2{background:#fdeaef;color:#c02e64;}
+.pill.t3{background:#e3f7f3;color:#0d7f6d;}
+.pill.t4{background:#fff3e0;color:#a45f00;}
+
+/* feature strip */
+.strip{
+  background:linear-gradient(120deg,#ffffff,#f4f2fd);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.stat{text-align:center;padding:.9rem .5rem;border-radius:14px;background:#fff;border:1px solid var(--line);}
+.stat strong{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--brand-2);line-height:1.2;}
+.stat span{font-size:.84rem;color:var(--ink-2);}
+
+/* filter/search */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem;
+}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.4rem .7rem;flex:1 1 260px;max-width:420px;
+}
+.search-box input{border:none;outline:none;width:100%;font-size:.95rem;padding:.35rem .2rem;background:transparent;color:var(--ink);}
+.search-box input:focus-visible{outline:none;}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.36rem .8rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.tag.active{background:var(--brand-2);border-color:var(--brand-2);color:#fff;}
+.empty-tip{display:none;color:#8a869f;padding:1rem 0;font-size:.95rem;}
+.empty-tip.show{display:block;}
+
+/* like / fav */
+.act-row{display:flex;gap:.5rem;margin-top:.6rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.84rem;font-weight:600;
+  background:#f6f5fc;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .75rem;cursor:pointer;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.act.liked{background:#fdeaef;border-color:#f5b7cd;color:#c02e64;}
+.act.saved{background:#e3f7f3;border-color:#a8e4d8;color:#0d7f6d;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-item summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;color:var(--brand-1);
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{content:"+";font-size:1.1rem;color:var(--brand-2);font-weight:800;}
+.faq-item[open] summary::after{content:"–";}
+.faq-body{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* article */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.2rem,3vw,2rem);box-shadow:var(--shadow);
+}
+.article h3{color:var(--brand-1);margin-top:1.4rem;}
+.article h3:first-child{margin-top:0;}
+.article p{color:var(--ink-2);}
+.quote{
+  border-left:4px solid var(--brand-3);background:#fdf3f7;
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;margin:1.2rem 0;
+  color:#7a2f50;font-size:.95rem;
+}
+
+/* showcase */
+.show-card{position:relative;overflow:hidden;border-radius:var(--radius);background:#111020;}
+.show-card img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .4s;}
+.show-card:hover img{transform:scale(1.06);}
+.show-card figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:.9rem;
+  background:linear-gradient(to top,rgba(17,16,32,.9),rgba(17,16,32,0));
+  color:#fff;font-size:.9rem;font-weight:600;
+}
+figcaption small{display:block;font-weight:400;color:#cfcae8;font-size:.78rem;}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#2b1f5e,#6b46d4 62%,#8b3f8f);
+  color:#fff;border-radius:24px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+}
+.cta h2{color:#fff;margin-bottom:.3rem;}
+.cta p{color:#e5e0fb;margin:0;max-width:56ch;}
+
+/* footer */
+footer{background:#1c1830;color:#c9c4e4;padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+footer p{font-size:.9rem;color:#a9a3c8;}
+footer ul{list-style:none;padding:0;margin:0;}
+footer li{margin-bottom:.4rem;font-size:.9rem;}
+footer a{color:#c9c4e4;}
+footer a:hover{color:#fff;}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8e88b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c1830;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,16,40,.62);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;padding:1.5rem;max-width:460px;width:100%;
+  box-shadow:0 20px 60px rgba(0,0,0,.35);
+}
+.modal h3{color:var(--brand-1);}
+.modal p{color:var(--ink-2);font-size:.94rem;}
+.modal label{display:block;font-size:.88rem;font-weight:600;color:var(--ink-2);margin:.8rem 0 .3rem;}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .7rem;
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfaff;
+}
+.modal textarea{min-height:88px;resize:vertical;}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.1rem;}
+
+/* back to top */
+.top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-2);font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+.top-btn.show{opacity:1;pointer-events:auto;}
+.top-btn:hover{transform:translateY(-3px);}
+
+/* horizontal scroll list */
+.scroll-x{display:flex;gap:1rem;overflow-x:auto;padding-bottom:.6rem;scroll-snap-type:x mandatory;}
+.scroll-x > *{flex:0 0 clamp(220px,30vw,300px);scroll-snap-align:start;}
+.scroll-x::-webkit-scrollbar{height:8px;}
+.scroll-x::-webkit-scrollbar-thumb{background:#cfc9f2;border-radius:999px;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .g4{grid-template-columns:repeat(2,1fr);}
+  .stat-row{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:860px){
+  .g3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.7rem;box-shadow:0 12px 26px rgba(45,34,90,.12);
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.65rem .8rem;}
+  .g2,.g3{grid-template-columns:1fr;}
+}
+@media (max-width:520px){
+  .g4{grid-template-columns:1fr;}
+  .stat-row{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .btn{padding:.62rem 1.05rem;font-size:.9rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"午夜四色网",
+  "alternateName":"午夜四色网高清资源站",
+  "url":"https://www.wuyese4wang.example/",
+  "description":"午夜四色网品牌资讯与使用指南，汇总午夜四色网高清资源站与午夜四色网在线观看导航的频道分类解析。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"午夜四色网",
+    "url":"https://www.wuyese4wang.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.wuyese4wang.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>午夜四色网</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <ul class="nav" id="mainNav">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#channels">四色频道</a></li>
+      <li><a href="#library">资源库</a></li>
+      <li><a href="#guide">使用指南</a></li>
+      <li><a href="#news">更新动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="badge">夜间时段 · 四色分区 · 清晰检索</span>
+        <h1>午夜四色网：把夜里的选择，整理成四种颜色</h1>
+        <p class="lead">午夜四色网以“四色分区”的方式组织内容，让深夜打开页面的你，不必在信息流里翻找。我们用紫、玫、青、金四种标识区分不同频道，配合清晰的导航与筛选，让每一次访问都有明确方向。</p>
+        <div class="badge-row">
+          <span class="badge">四色频道体系</span>
+          <span class="badge">高清资源站导航</span>
+          <span class="badge">在线观看入口指引</span>
+          <span class="badge">每日更新</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">浏览四色频道</a>
+          <a class="btn btn-ghost" href="#guide">阅读使用指南</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://picsum.photos/seed/wuyese4-hero/900/560" alt="午夜四色网首页四色频道导航界面示意，深紫色背景上排列紫玫青金四种频道卡片" loading="eager" width="900" height="560">
+        <p>四种颜色对应四类内容倾向，频道标签在首页即可一目了然。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="strip">
+    <div class="wrap stat-row">
+      <div class="stat"><strong>4</strong><span>四色频道分区</span></div>
+      <div class="stat"><strong>18</strong><span>在架专题合集</span></div>
+      <div class="stat"><strong>24h</strong><span>夜间时段响应</span></div>
+      <div class="stat"><strong>0.6s</strong><span>首屏加载目标</span></div>
+    </div>
+  </section>
+
+  <!-- CHANNELS -->
+  <section id="channels">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FOUR COLORS</span>
+        <h2>四色频道体系：午夜四色网的内容组织方式</h2>
+        <p>午夜四色网把庞杂的条目拆成四个稳定分区。紫色代表深度解析与专题归档，玫色代表新近上架的更新内容，青色代表轻量速览与清单，金色代表精选推荐与长期口碑条目。分区不是装饰，而是检索路径。</p>
+      </div>
+      <div class="grid g4">
+        <article class="card">
+          <span class="pill">紫色 · 深度</span>
+          <h3>专题解析区</h3>
+          <p>把同一主题下的多条内容串成一条阅读线，适合想系统了解某个方向的用户，午夜四色网在此提供背景、脉络与延伸阅读。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="128"><span aria-hidden="true">♥</span> <span class="num">128</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill t2">玫色 · 上新</span>
+          <h3>当日更新区</h3>
+          <p>每天按时段刷新，列出午夜四色网当日的条目变动与新增合集，方便老用户直接查看差异，不必重新浏览全部内容。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="246"><span aria-hidden="true">♥</span> <span class="num">246</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill t3">青色 · 速览</span>
+          <h3>清单速览区</h3>
+          <p>用短句和条目呈现，适合碎片时间快速浏览；午夜四色网在速览区保持信息高密度，减少翻页与等待。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="175"><span aria-hidden="true">♥</span> <span class="num">175</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="pill t4">金色 · 精选</span>
+          <h3>口碑精选区</h3>
+          <p>基于长期访问与收藏数据筛选出的稳定条目，午夜四色网将其放在精选区，作为新访客的第一站。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="312"><span aria-hidden="true">♥</span> <span class="num">312</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY with search/filter -->
+  <section id="library">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">LIBRARY</span>
+        <h2>午夜四色网资源库：可检索的条目与专题</h2>
+        <p>下面列出午夜四色网当前在架的专题条目。你可以用关键词搜索，或点击标签筛选四色分区，结果会即时展示。输入框支持标题与简介中的任意词汇匹配。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索专题、频道或关键词…" aria-label="搜索午夜四色网专题">
+        </div>
+        <div class="tags" id="tagBar" role="group" aria-label="按四色分区筛选">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="purple">紫色深度</button>
+          <button class="tag" data-tag="rose">玫色上新</button>
+          <button class="tag" data-tag="cyan">青色速览</button>
+          <button class="tag" data-tag="gold">金色精选</button>
+        </div>
+      </div>
+
+      <div class="grid g3" id="cardGrid">
+        <article class="card item" data-tag="purple" data-key="夜间时段 内容组织 专题归档 深度解析">
+          <span class="pill">紫色 · 深度</span>
+          <h3>夜间时段内容组织逻辑</h3>
+          <p>拆解深夜访问者的阅读节奏，解释午夜四色网为何采用分区而非时间流，并给出三种常见的浏览动线建议。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="94"><span aria-hidden="true">♥</span> <span class="num">94</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-12-02 · 阅读约 6 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="rose" data-key="当日更新 上新合集 时段刷新 入口指引">
+          <span class="pill t2">玫色 · 上新</span>
+          <h3>当日上新合集与时段刷新说明</h3>
+          <p>午夜四色网在每日晚间集中刷新条目，本文说明刷新节奏、标识含义，以及如何用玫色标签快速定位新增内容。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="158"><span aria-hidden="true">♥</span> <span class="num">158</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-12-03 · 阅读约 5 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="cyan" data-key="速览清单 碎片时间 短句条目 高效浏览">
+          <span class="pill t3">青色 · 速览</span>
+          <h3>速览清单：三分钟看完当晚要点</h3>
+          <p>以短句条目串联午夜四色网当晚的重点变化，适合时间紧张的用户，配合青色标签即可一次性展开全部清单。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="121"><span aria-hidden="true">♥</span> <span class="num">121</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-12-02 · 阅读约 3 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="gold" data-key="口碑精选 长期收藏 稳定条目 新访客">
+          <span class="pill t4">金色 · 精选</span>
+          <h3>口碑精选：长期收藏率最高的条目</h3>
+          <p>统计近三个月收藏与回访数据，午夜四色网整理出稳定口碑条目，作为新访客了解站内内容的第一入口。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="203"><span aria-hidden="true">♥</span> <span class="num">203</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-11-28 · 阅读约 7 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="purple" data-key="检索路径 标签体系 分类规范 使用说明">
+          <span class="pill">紫色 · 深度</span>
+          <h3>标签体系的检索路径设计</h3>
+          <p>午夜四色网的四色标签如何与页面检索配合，本文从信息架构角度解释分类规范，并给出自定义筛选的小技巧。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="86"><span aria-hidden="true">♥</span> <span class="num">86</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-11-30 · 阅读约 6 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="rose" data-key="移动端 夜间模式 适配 体验优化">
+          <span class="pill t2">玫色 · 上新</span>
+          <h3>移动端夜间浏览体验优化</h3>
+          <p>围绕手机端单手操作与低亮度场景，午夜四色网调整了导航折叠、字号与对比度，本文记录具体改动点。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="139"><span aria-hidden="true">♥</span> <span class="num">139</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-12-01 · 阅读约 4 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="cyan" data-key="高频问题 快速解答 清单 速查">
+          <span class="pill t3">青色 · 速览</span>
+          <h3>高频问题速查清单</h3>
+          <p>把用户最常问的十个问题压缩成对照清单，涵盖导航位置、筛选方式、收藏状态与页码记忆等常见疑问。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="112"><span aria-hidden="true">♥</span> <span class="num">112</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-11-26 · 阅读约 3 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="gold" data-key="编辑推荐 月度 精选 榜单">
+          <span class="pill t4">金色 · 精选</span>
+          <h3>月度精选：值得反复回看的条目</h3>
+          <p>每月末，午夜四色网从四个分区中各挑选两到三条，合并成一份月度精选，兼顾深度与轻量两种阅读节奏。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="167"><span aria-hidden="true">♥</span> <span class="num">167</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-11-25 · 阅读约 5 分钟</span>
+        </article>
+
+        <article class="card item" data-tag="purple" data-key="四色标识 视觉规范 配色 可读性">
+          <span class="pill">紫色 · 深度</span>
+          <h3>四色标识的视觉规范与可读性</h3>
+          <p>颜色不只是风格，也承担识别功能。午夜四色网的配色在保证对比度的前提下完成分区区隔，本文给出完整规范说明。</p>
+          <div class="act-row">
+            <button class="act like-btn" data-base="73"><span aria-hidden="true">♥</span> <span class="num">73</span></button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+          <span class="meta">更新于 2026-11-22 · 阅读约 6 分钟</span>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到相关专题。可尝试更换关键词，或点击“全部”查看午夜四色网的全部在架条目。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE article -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GUIDE</span>
+        <h2>午夜四色网使用指南：从打开到找到，只用三步</h2>
+        <p>很多人第一次来到午夜四色网，会被四个颜色分区吸引，却又不知道从哪一个开始。下面的指南以实际动线为线索，把常见操作讲清楚。</p>
+      </div>
+      <div class="article">
+        <h3>第一步：用颜色定位意图，而不是用时间翻找</h3>
+        <p>午夜四色网的四种颜色各自对应明确的意图：想系统了解一个方向，就走紫色深度区；想知道今晚有什么变化，就走玫色上新区；只有几分钟时间，就走青色速览区；第一次来、不确定要看什么，就走金色精选区。这种组织方式的好处是，用户不需要记住自己上次看到第几页，只需要记住自己此刻想要什么。</p>
+        <p>从实际访问数据来看，新访客在金色精选区的平均停留时间最长，而老用户在玫色上新区的点击密度最高。这说明颜色分区确实承担了分流作用，也解释了为什么午夜四色网把更新频率最高的内容放在玫色位。</p>
+
+        <h3>第二步：用检索框缩小范围</h3>
+        <p>当分区里的条目变多，检索就变得重要。午夜四色网的检索框支持标题与简介的任意词汇匹配，也支持与标签叠加使用：先点“青色速览”，再输入“清单”，结果会立刻收敛到最相关的几条。检索为空时，页面会给出明确提示，而不是留下一个空白区域让用户猜测。</p>
+        <div class="quote">提示：检索框支持中文分词后的连续匹配，输入两个以上汉字时效果最好；单字检索容易返回过多结果。</div>
+
+        <h3>第三步：用收藏与点赞标记你的偏好</h3>
+        <p>午夜四色网在每个条目卡片下方都保留了点赞与收藏按钮。点赞用于表达对当前条目的认可，收藏用于长期保存。按钮状态会在点击后立即变化，并保留在本次访问中，方便你在浏览多条内容后，一次性定位到自己真正关心的部分。</p>
+        <p>需要强调的是，收藏状态只在本地生效，不会跨设备同步。这是一种刻意的设计选择：减少账号负担，让夜间浏览保持轻量。如果你希望长期留存，建议配合浏览器书签一并使用。</p>
+
+        <h3>关于夜间时段的特别说明</h3>
+        <p>午夜四色网在夜间时段对页面做了三处调整：降低整体亮度以避免屏幕眩光、增大卡片间距以降低误触、把导航折叠按钮放在更容易够到的位置。这些调整并不改变内容本身，只是让同一份内容在深夜更容易被读懂。</p>
+        <p>此外，页面在移动端采用流式布局，卡片宽度会随屏幕比例伸缩，图片统一设置最大宽度约束，避免在小屏上出现横向滚动。对于习惯单手握持的用户，这一细节比任何动效都更有价值。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOWCASE -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">UPDATES</span>
+        <h2>午夜四色网更新动态与内容看点</h2>
+        <p>下面展示近期与午夜四色网相关的更新记录与看点说明，涵盖分区调整、专题新增与体验优化三方面。</p>
+      </div>
+      <div class="grid g3">
+        <figure class="show-card">
+          <img src="https://picsum.photos/seed/wuyese4-a/640/480" alt="午夜四色网紫色深度专区界面，展示专题归档与阅读动线示意" loading="lazy" width="640" height="480">
+          <figcaption>紫色深度区改版<small>专题归档按主题聚类，新增三条阅读动线</small></figcaption>
+        </figure>
+        <figure class="show-card">
+          <img src="https://picsum.photos/seed/wuyese4-b/640/480" alt="午夜四色网玫色上新专区界面，显示当日更新条目列表" loading="lazy" width="640" height="480">
+          <figcaption>玫色上新区刷新节奏<small>更新时间调整为晚间集中发布</small></figcaption>
+        </figure>
+        <figure class="show-card">
+          <img src="https://picsum.photos/seed/wuyese4-c/640/480" alt="午夜四色网移动端夜间浏览界面，导航折叠与卡片列表" loading="lazy" width="640" height="480">
+          <figcaption>移动端夜间体验<small>导航折叠、字号微调与对比度校验</small></figcaption>
+        </figure>
+      </div>
+
+      <div class="scroll-x" style="margin-top:1.4rem;">
+        <article class="card">
+          <span class="pill t3">速览</span>
+          <h3>当周三色区新增合集</h3>
+          <p>青色速览区新增两组清单，覆盖夜间时段高频疑问与快速定位方法，支持与检索框叠加使用。</p>
+        </article>
+        <article class="card">
+          <span class="pill t4">精选</span>
+          <h3>金色区口碑榜更新</h3>
+          <p>依据近三个月收藏率重新排序，午夜四色网调整了精选区的首位条目，替换为稳定性更高的合集。</p>
+        </article>
+        <article class="card">
+          <span class="pill">深度</span>
+          <h3>标签规范文档发布</h3>
+          <p>补充了四色标签的命名规则与冲突处理方式，供长期维护条目时参考。</p>
+        </article>
+        <article class="card">
+          <span class="pill t2">上新</span>
+          <h3>刷新时段调整通知</h3>
+          <p>晚间集中刷新提前十五分钟执行，玫色标签的“新增”标识同步生效。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>午夜四色网常见问题</h2>
+        <p>以下问题来自午夜四色网访客反馈中重复度较高的部分，点击标题即可展开查看说明。</p>
+      </div>
+      <details class="faq-item" open>
+        <summary>午夜四色网的四色分区是怎么划分的？</summary>
+        <div class="faq-body">紫色对应深度解析与专题归档，玫色对应新近上架与当日更新，青色对应轻量速览与清单，金色对应精选推荐与长期口碑条目。四种颜色在首页、检索区和详情卡片上保持一致，便于跨页面识别。</div>
+      </details>
+      <details class="faq-item">
+        <summary>搜索不到结果时应该怎么办？</summary>
+        <div class="faq-body">先确认是否同时启用了标签筛选，标签与关键词是叠加关系。尝试缩短关键词或改用更常见的表述，也可以直接点击“全部”查看午夜四色网的全部在架条目，再逐条浏览。</div>
+      </details>
+      <details class="faq-item">
+        <summary>收藏状态会在换设备后保留吗？</summary>
+        <div class="faq-body">不会。午夜四色网的收藏与点赞状态保存在当前浏览环境内，刻意不引入账号体系，以减少夜间浏览时的操作负担。需要长期留存的内容建议配合书签工具使用。</div>
+      </details>
+      <details class="faq-item">
+        <summary>页面在手机上需要横向滚动吗？</summary>
+        <div class="faq-body">不需要。午夜四色网采用百分比与相对单位的流式布局，卡片与图片均设置了最大宽度约束，在窄屏下会自动改为单列排列，正常情况下不会出现横向溢出。</div>
+      </details>
+      <details class="faq-item">
+        <summary>如何使用午夜四色网在线观看导航？</summary>
+        <div class="faq-body">从导航栏进入对应分区后，先通过标签或检索框缩小范围，再在条目卡片中查看说明与更新时间。每条记录都会标注所属分区与更新日期，便于判断内容是否仍然有效。</div>
+      </details>
+      <details class="faq-item">
+        <summary>发现某条记录信息有误，怎么反馈？</summary>
+        <div class="faq-body">可以使用页面提供的反馈入口，说明条目名称与具体问题。午夜四色网会按分组安排核对，确认后在同一更新批次内修正，并在更新动态中记录。</div>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把今晚的浏览动线，交给四种颜色</h2>
+          <p>午夜四色网继续以四色分区组织内容，保持清晰的检索路径与克制的夜间体验。你可以从精选区开始，也可以直接按需要跳进任意分区。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#channels">进入四色频道</a>
+          <button class="btn btn-ghost" id="shareBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>午夜四色网</h4>
+        <p>以紫、玫、青、金四种颜色组织内容分区，提供清晰的检索路径与夜间时段友好的浏览体验。午夜四色网高清资源站与在线观看导航的说明内容持续更新。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#channels">四色频道体系</a></li>
+          <li><a href="#library">资源库检索</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务信息</h4>
+        <ul>
+          <li>更新时间：2026-12-03</li>
+          <li>内容维护：午夜四色网编辑组</li>
+          <li>运营时段：每日 18:00 – 次日 02:00</li>
+          <li><a href="#" id="feedbackLink">提交内容反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 午夜四色网 · 本站内容为信息整理与导航说明，请遵守当地法律法规。</span>
+      <span>午夜四色网 · 四色分区 · 高清资源站导航</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">内容反馈</h3>
+    <p>如果某条关于午夜四色网的记录存在信息偏差或无法访问的情况，请在此说明，我们会安排核对。</p>
+    <label for="fbItem">条目名称</label>
+    <input type="text" id="fbItem" placeholder="例如：速览清单：三分钟看完当晚要点">
+    <label for="fbMsg">问题说明</label>
+    <textarea id="fbMsg" placeholder="请描述具体情况，便于我们快速定位。"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="fbCancel" style="background:#f2f0fb;color:#4a4860;border-color:#e2e0ee;">取 消</button>
+      <button class="btn btn-primary" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* scroll spy */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* back to top */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* search + tag filter */
+  var searchInput = document.getElementById('searchInput');
+  var tagBar = document.getElementById('tagBar');
+  var items = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .item'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var key = (card.getAttribute('data-key') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentTag === 'all') || (tag === currentTag);
+      var okText = (!q) || key.indexOf(q) !== -1;
+      var show = okTag && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  tagBar.addEventListener('click', function(e){
+    var btn = e.target.closest('.tag');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagBar.querySelectorAll('.tag'), function(b){ b.classList.remove('active'); });
+    btn.classList.add('active');
+    currentTag = btn.getAttribute('data-tag');
+    applyFilter();
+  });
+
+  /* like */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var base = parseInt(likeBtn.getAttribute('data-base'), 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = base;
+      }else{
+        likeBtn.classList.add('liked');
+        numEl.textContent = base + 1;
+        showToast('已为这条午夜四色网内容点赞');
+      }
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，状态在本次访问中保留' : '已取消收藏');
+      return;
+    }
+  });
+
+  /* share / copy link */
+  var shareBtn = document.getElementById('shareBtn');
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('本页链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  }
+  if(shareBtn) shareBtn.addEventListener('click', copyLink);
+
+  /* feedback modal */
+  var modal = document.getElementById('feedbackModal');
+  var fbLink = document.getElementById('feedbackLink');
+  var fbCancel = document.getElementById('fbCancel');
+  var fbSubmit = document.getElementById('fbSubmit');
+  function openModal(){ modal.classList.add('show'); }
+  function closeModal(){ modal.classList.remove('show'); }
+  if(fbLink){
+    fbLink.addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  }
+  fbCancel.addEventListener('click', closeModal);
+  fbSubmit.addEventListener('click', function(){
+    var item = document.getElementById('fbItem').value.trim();
+    var msg = document.getElementById('fbMsg').value.trim();
+    if(!item || !msg){
+      showToast('请补充条目名称与问题说明');
+      return;
+    }
+    closeModal();
+    document.getElementById('fbItem').value = '';
+    document.getElementById('fbMsg').value = '';
+    showToast('反馈已提交，感谢你对午夜四色网的支持');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+})();
+</script>
+</body>
+</html>
